@@ -15,7 +15,7 @@
 13. Hırkam evde miymiş?
 14. Bugün mü yapılacak etkinlik?
 15. Sonuçlar açıklanmış, değil mi?
-16. Ayşe bu kitabı okumuş değil.
+16. Ayşe bu kitabı okumamış değil.
 17. Genel olarak okumayı değil, resim yapmayı seviyor.
 18. Okuduklarını değil, okuyacaklarını anlatıyor.
 19. Bunun mavisi daha güzel, bana maviyi verir misin?
