@@ -1,4 +1,4 @@
-# Initial 20 Turkish Sentences
+# Selected 20 Turkish Sentences
 
 1. Bizimki yazlıktaki çocuk odasını apar topar derleyip toplamış, mutfağın masasını da elden çıkarmıştı.
 2. Sana bunu hep söylüyorum, sabahları arkadaşınla telefonda konuşurken benden bahsetme.
