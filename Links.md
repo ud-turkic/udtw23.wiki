@@ -4,3 +4,6 @@
     - https://zoom.us/j/94784185477
     - Meeting ID: 947 8418 5477
     - Passcode: 985109
+- [Abstract edit access link on Overleaf](https://www.overleaf.com/5335652146drnffzjczbcd#25663e)
+    - Event: [UniDive 2nd general meeting](https://unidive.lisn.upsaclay.fr/doku.php?id=meetings:general_meetings:2nd_unidive_general_meeting_call_for_abstracts)
+    - Deadline: 24 November 2023
