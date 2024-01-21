@@ -4,6 +4,9 @@
     - https://zoom.us/j/94784185477
     - Meeting ID: 947 8418 5477
     - Passcode: 985109
-- [Abstract link on Overleaf](https://www.overleaf.com/project/64f856dea3ac76360acd8ed7)
+- UniDive 2nd Workshop
     - Event: [UniDive 2nd general meeting](https://unidive.lisn.upsaclay.fr/doku.php?id=meetings:general_meetings:2nd_unidive_general_meeting_call_for_abstracts)
+    - Overleaf links
+        - [Abstract](https://www.overleaf.com/project/64f856dea3ac76360acd8ed7)
+        - [Poster edit access](https://www.overleaf.com/9588784668ykvfnvrpvnty#bf2821)
 - [Paper edit access link on Overleaf](https://www.overleaf.com/2249695377vkwjtsyptcwf#e6cf97)
