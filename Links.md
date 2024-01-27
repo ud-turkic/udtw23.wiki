@@ -9,4 +9,5 @@
     - Overleaf links
         - [Abstract](https://www.overleaf.com/project/64f856dea3ac76360acd8ed7)
         - [Poster edit access](https://www.overleaf.com/9588784668ykvfnvrpvnty#bf2821)
+        - [1-page booster slide edit access](https://www.overleaf.com/9457244439pjvnwjfbwmfr#8549b1)
 - [Paper edit access link on Overleaf](https://www.overleaf.com/2249695377vkwjtsyptcwf#e6cf97)
