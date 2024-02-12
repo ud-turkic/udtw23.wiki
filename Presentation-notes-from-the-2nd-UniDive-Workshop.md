@@ -8,7 +8,7 @@ These are the notes that I've (Furkan) taken during the presentation of the post
     - She favored the 4th way of annotation (regarding the pronominal issue) which has an empty form / lemma.
         - She mentioned that the unit seems like an embedded clause without a verb.
     - Question particle
-        - I mentioned that it acts as an infix in Turkic languages. Even though it seems like a word of its own in Turkish, even some speakers write it without a space.
+        - I mentioned that it acts as an infix in Turkic languages. Even though it seems like a word of its own in Turkish, some speakers even write it without a space.
         - She mentioned the lack of prosodic information in UD.
 - [Federica Gamba](https://ufal.mff.cuni.cz/federica-gamba) (the author of the "Universalising Latin Universal Dependencies: a harmonisation of Latin treebanks in UD", 2023 with Daniel Zeman)
     - She mentioned the difficulties they encountered in the work.
