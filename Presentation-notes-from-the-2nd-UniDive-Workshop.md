@@ -20,7 +20,7 @@ These are the notes that I've (Furkan) taken during the presentation of the post
         - He favored the "no segmentation" choice partly because it's simpler to implement and also it's favored by some members.
         - We can split automatically, if we choose the 3rd option of "segmenting before -ki".
     - Didn't like the 4th option at all. Empty form seems out of question.
-- Andre
+- [Andre Coneglian](https://www.researchgate.net/profile/Andre-Coneglian)
     - Regarding "oblique/object" issue, he mentioned the book 'Morphosyntax' by William Croft, 2022. | [its DOI link](https://doi.org/10.1017/9781316145289)
         - Talks about argument structure in several chapters, may be highly relevant.
         - Mentioned _salience_, finding the most salient after the subject could be a way.
