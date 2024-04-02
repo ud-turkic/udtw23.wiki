@@ -1,7 +1,7 @@
 - [Google Calendar](https://calendar.google.com/calendar/u/0?cid=MzM4ZDEwNGVkZWRmN2RiMzA1NGVjZmI4MTQ5N2UwNzk3ZWZhNzJmNGRhZmNlMGVkZGM4NzhmYzM4NGQ5Yzg1M0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
 - [Google Group](https://groups.google.com/g/ud-turkic-workshop)
 - Zoom link for the meetings:
-    - https://zoom.us/j/94784185477
+    - [zoom.us/j/94784185477](https://zoom.us/j/94784185477)
     - Meeting ID: 947 8418 5477
     - Passcode: 985109
 - UniDive 2nd Workshop
