@@ -1,6 +1,10 @@
-# Meeting Notes
+# Meetings 
 
-## 2024
+- Regular Zoom Link: [zoom.us/j/94784185477](https://zoom.us/j/94784185477) (Passcode: 985109)
+
+## Notes
+
+### 2024
 
 - July
     - [19](2024-7-19)
@@ -22,7 +26,7 @@
     - [27](2024-1-27)
     - [20](2024-1-20)
 
-## 2023
+### 2023
 
 - December
     - [23](2023-12-23)
